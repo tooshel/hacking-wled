@@ -1,0 +1,6 @@
+{
+  "_about": "Thunderstorm at midnight: WLED's own Lightning effect, white-blue strikes over a dark navy sky.",
+  "on": true, "bri": 160, "transition": 7,
+  "seg": [{ "id": 0, "fx": "Lightning", "sx": 150, "ix": 140, "pal": "Default",
+            "col": [[200, 210, 255], [0, 0, 22], [0, 0, 0]] }]
+}

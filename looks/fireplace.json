@@ -1,0 +1,5 @@
+{
+  "_about": "Cozy fireplace: Fire 2012 with the Fire palette.",
+  "on": true, "bri": 170, "transition": 7,
+  "seg": [{ "id": 0, "fx": "Fire 2012", "sx": 110, "ix": 160, "pal": "Fire" }]
+}

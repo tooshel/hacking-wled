@@ -1,0 +1,10 @@
+{
+  "_about": "Two segments: the first half twinkles red and green, the second half is a gold sparkle. Shows how to split a strip. Segment bounds are for 50 LEDs; change stop to fit yours.",
+  "on": true, "bri": 150, "transition": 7,
+  "seg": [
+    { "id": 0, "start": 0,  "stop": 25, "fx": "Twinklefox", "sx": 70, "ix": 190, "pal": "* Colors 1&2",
+      "col": [[255, 0, 0], [0, 200, 40], [0, 0, 0]] },
+    { "id": 1, "start": 25, "stop": 50, "fx": "Solid Glitter", "sx": 128, "ix": 90, "pal": "Default",
+      "col": [[255, 150, 30], [255, 255, 255], [0, 0, 0]] }
+  ]
+}

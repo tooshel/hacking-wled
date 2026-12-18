@@ -1,0 +1,5 @@
+{
+  "_about": "Calm ocean: Pacifica, a slow layered-wave effect made for this.",
+  "on": true, "bri": 140, "transition": 15,
+  "seg": [{ "id": 0, "fx": "Pacifica", "sx": 90, "ix": 128 }]
+}

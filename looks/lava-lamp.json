@@ -1,0 +1,5 @@
+{
+  "_about": "Lava lamp in slow motion: very slow Colorwaves through the Lava palette.",
+  "on": true, "bri": 150, "transition": 20,
+  "seg": [{ "id": 0, "fx": "Colorwaves", "sx": 20, "ix": 80, "pal": "Lava" }]
+}

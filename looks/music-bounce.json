@@ -1,0 +1,5 @@
+{
+  "_about": "Sound reactive: Gravimeter makes the lights jump with the room's volume. Talk, clap or play music.",
+  "on": true, "bri": 160, "transition": 7,
+  "seg": [{ "id": 0, "fx": "Gravimeter", "sx": 99, "ix": 150, "pal": "Party" }]
+}
